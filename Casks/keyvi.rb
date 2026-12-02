@@ -1,9 +1,9 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 cask "keyvi" do
-  version "1.0.1"
-  sha256 "574a27e823a6c3e7c4957e8b841d9aa89bedbae50d1877a3149a6053e42061be"
+  version "1.0.2"
+  sha256 "3a227654c25c50658aa6aa096ad20e978044c8c8d9142738a2b7d156ae402a88"
 
-  url "https://keyvi.kal.vn/download/keyvi-1.0.1.dmg"
+  url "https://keyvi.kal.vn/download/keyvi-1.0.2.dmg"
   name "KeyVi"
   desc "Vietnamese input method (Telex and VNI)"
   homepage "https://keyvi.kal.vn/"
